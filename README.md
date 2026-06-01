@@ -10,7 +10,7 @@ giving a clear view of the western Pacific including New Zealand, Australia,
 and East Asia. The image is visible-light Band 3 (0.64 µm), so it is dark on
 the night side of Earth.
 
-![example full-disk Himawari image](https://himawari8.nict.go.jp/img/D531106/1d/550/2024/01/01/000000_0_0.png)
+![Himawari full-disk satellite image of the western Pacific](sample.png)
 
 ## Requirements
 
