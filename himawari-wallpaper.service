@@ -1,0 +1,10 @@
+[Unit]
+Description=Update Himawari satellite wallpaper
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/bin/update-himawari-wallpaper.py
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
+StandardOutput=journal
+StandardError=journal
