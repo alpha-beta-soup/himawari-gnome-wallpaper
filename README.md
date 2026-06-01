@@ -76,4 +76,4 @@ python3 ~/.local/bin/update-himawari-wallpaper.py
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0 — see [LICENSE.md](LICENSE.md).
